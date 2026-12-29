@@ -1,0 +1,27 @@
+{
+  "name": "tic-tac-toe-web",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haseeb0910/tic-tac-toe-web.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Haseeb0910/tic-tac-toe-web/issues"
+  },
+  "homepage": "https://github.com/Haseeb0910/tic-tac-toe-web#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.17",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
