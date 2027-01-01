@@ -19,3 +19,10 @@ test("new game clears the board", () => {
   fireEvent.click(screen.getByRole("button", { name: "New game" }));
   expect(cell(1).textContent).toBe("");
 });
+
+test("a finished game shows the result and locks the board", () => {
+  render(<App />);
+  for (let n = 1; n <= 9; n++) fireEvent.click(cell(n));
+  expect(screen.getByRole("status").textContent).toMatch(/Computer wins|draw/);
+  for (let n = 1; n <= 9; n++) expect((cell(n) as HTMLButtonElement).disabled).toBe(true);
+});
